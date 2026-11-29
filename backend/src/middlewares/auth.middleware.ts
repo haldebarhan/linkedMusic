@@ -4,12 +4,13 @@ import { PrismaClient, Status, SubscriptionStatus } from "@prisma/client";
 import { NextFunction } from "express";
 import { FirebaseService } from "../utils/services/firebase.service";
 import { formatResponse } from "../utils/helpers/response-formatter";
-import { S3Service } from "../utils/services/s3.service";
 import { ENV } from "../config/env";
+import { getStorageService } from "@/utils/services/storages";
+
+const storageService = getStorageService();
 
 const prisma: PrismaClient = DatabaseService.getPrismaClient();
 const firebaseService = FirebaseService.getInstance();
-const s3service: S3Service = S3Service.getInstance();
 
 const authMiddleware = async (
   req: AuthenticatedRequest,
@@ -93,7 +94,7 @@ const authMiddleware = async (
       });
       return res.status(401).json(response);
     }
-    user.profileImage = await s3service.generatePresignedUrl(
+    user.profileImage = await storageService.generatePresignedUrl(
       ENV.AWS_S3_DEFAULT_BUCKET,
       user.profileImage
     );

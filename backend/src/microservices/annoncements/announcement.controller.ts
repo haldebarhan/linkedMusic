@@ -15,9 +15,11 @@ import { saveAnnouncementFiles } from "../../utils/functions/save-file";
 import { ENV } from "../../config/env";
 import { AnnouncementStatus } from "@prisma/client";
 import { paginatedResponse } from "../../utils/helpers/paginated-response";
-import { S3Service } from "../../utils/services/s3.service";
 import { cursorPage, parseCursor } from "../../utils/helpers/cursor-pagination";
-const minioService: S3Service = S3Service.getInstance();
+import { getStorageService } from "../../utils/services/storages";
+
+const storageService = getStorageService();
+
 
 @injectable()
 export class AnnouncementController {
@@ -61,7 +63,7 @@ export class AnnouncementController {
         await this.announcementService.getAnnouncementById(id);
       const ownerImage = announcement.owner.profileImage;
       announcement.owner.profileImage = ownerImage
-        ? await minioService.generatePresignedUrl(
+        ? await storageService.generatePresignedUrl(
             ENV.AWS_S3_DEFAULT_BUCKET,
             ownerImage,
           )
@@ -78,7 +80,7 @@ export class AnnouncementController {
         fichiers.map(async (f) => {
           if (f.startsWith("https")) return f;
           else {
-            const url = await minioService.generatePresignedUrl(
+            const url = await storageService.generatePresignedUrl(
               ENV.AWS_S3_DEFAULT_BUCKET,
               f,
             );
@@ -249,7 +251,7 @@ export class AnnouncementController {
         fichiers.map(async (f) => {
           if (f.startsWith("https")) return f;
           else {
-            const url = await minioService.generatePresignedUrl(
+            const url = await storageService.generatePresignedUrl(
               ENV.AWS_S3_DEFAULT_BUCKET,
               f,
             );

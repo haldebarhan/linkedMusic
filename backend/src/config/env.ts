@@ -14,7 +14,7 @@ const getEnv = (key: string, required: boolean = true): string => {
   const value = process.env[key];
   if (!value && required) {
     throw new Error(
-      `❌ Erreur: La variable d'environnement '${key}' est requise mais non définie.`
+      `❌ Erreur: La variable d'environnement '${key}' est requise mais non définie.`,
     );
   }
   return value ?? "";
@@ -47,7 +47,7 @@ export const ENV = {
   MAILER_SENDER_NAME: getEnv("MAILER_SENDER_NAME", true),
   MAILLER_CONFIRME_RP_TEMPLATE_ID: getEnv(
     "MAILLER_CONFIRME_RP_TEMPLATE_ID",
-    true
+    true,
   ),
   MAILLER_RP_TEMPLATE_ID: getEnv("MAILLER_RP_TEMPLATE_ID", true),
   MAILER_TEMPLATE_ID: getEnv("MAILER_TEMPLATE_ID", true),
@@ -70,6 +70,7 @@ export const ENV = {
 
   AWS_ENDPOINT: getEnv("AWS_ENDPOINT", false),
   AWS_S3_FORCE_PATH_STYLE: getEnv("AWS_S3_FORCE_PATH_STYLE", false),
+  STORAGE_DRIVER: getEnv("STORAGE_DRIVER", false),
 
   // JEKO
   JEKO_KEY_ID: getEnv("JEKO_KEY_ID", true),

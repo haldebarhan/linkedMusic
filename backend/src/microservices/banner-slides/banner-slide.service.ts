@@ -2,12 +2,13 @@ import { injectable } from "tsyringe";
 import { BannerSlideRepository } from "./banner-slide.repository";
 import createError from "http-errors";
 import { ENV } from "../../config/env";
-import { S3Service } from "../../utils/services/s3.service";
 import { invalideCache } from "../../utils/functions/invalidate-cache";
 import { cursorPage } from "../../utils/helpers/cursor-pagination";
 import { Order } from "../../utils/enums/order.enum";
 import { normalizeMediaType } from "@/utils/functions/utilities";
-const minioService: S3Service = S3Service.getInstance();
+import { getStorageService } from "@/utils/services/storages";
+const storageService = getStorageService();
+
 
 @injectable()
 export class BannerSlideService {
@@ -23,7 +24,7 @@ export class BannerSlideService {
     });
     rows.length > 0 && await Promise.all(
       rows.map(async (row) => {
-        row.mediaUrl = await minioService.generatePresignedUrl(
+        row.mediaUrl = await storageService.generatePresignedUrl(
           ENV.AWS_S3_DEFAULT_BUCKET,
           row.mediaUrl
         );

@@ -21,10 +21,12 @@ import { userRoom } from "../../sockets/room";
 import { EVENTS } from "../../sockets/event";
 import logger from "../../config/logger";
 import { countUnread } from "../../sockets/handlers/notification.handler";
-import { S3Service } from "../../utils/services/s3.service";
+import { getStorageService } from "@/utils/services/storages";
 
 const prisma: PrismaClient = DatabaseService.getPrismaClient();
-const minioService: S3Service = S3Service.getInstance();
+
+const storageService = getStorageService();
+
 
 @injectable()
 export class ContactRequestService {
@@ -134,7 +136,7 @@ export class ContactRequestService {
 
     await Promise.all(
       requests.map(async (r) => {
-        r.requester.profileImage = await minioService.generatePresignedUrl(
+        r.requester.profileImage = await storageService.generatePresignedUrl(
           ENV.AWS_S3_DEFAULT_BUCKET,
           r.requester.profileImage
         );

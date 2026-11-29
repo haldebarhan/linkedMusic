@@ -1,9 +1,9 @@
 import { ENV } from "../../config/env";
 import { container } from "tsyringe";
 import { MatchingService } from "../../microservices/matching/matching.service";
-import { S3Service } from "../services/s3.service";
+import { getStorageService } from "../services/storages/index";
 
-const minioService: S3Service = S3Service.getInstance();
+const storageService = getStorageService();
 const matching = container.resolve(MatchingService);
 
 export const buildThreadRows = async (data: any[], userId: number) => {
@@ -16,9 +16,9 @@ export const buildThreadRows = async (data: any[], userId: number) => {
       const peerName = isSub ? peer?.displayName : "Utilisateur (masqué)";
       const peerAvatar = isSub
         ? peer.profileImage
-          ? await minioService.generatePresignedUrl(
+          ? await storageService.generatePresignedUrl(
               ENV.AWS_S3_DEFAULT_BUCKET,
-              peer.profileImage
+              peer.profileImage,
             )
           : ""
         : "https://placehold.co/60x60";
@@ -34,7 +34,7 @@ export const buildThreadRows = async (data: any[], userId: number) => {
         lastAt: last.createdAt,
         peerBadge: peer.badge,
       };
-    })
+    }),
   );
   return threadRow;
 };

@@ -683,3 +683,7 @@ model BannerSlide {
 
     @@map("banner_slides")
 }
+
+model Card {
+    id Int @id @default(autoincrement())
+}

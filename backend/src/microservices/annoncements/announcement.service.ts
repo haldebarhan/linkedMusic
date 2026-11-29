@@ -37,12 +37,14 @@ import { EVENTS } from "../../sockets/event";
 import logger from "../../config/logger";
 import { countUnread } from "../../sockets/handlers/notification.handler";
 import { AnnouncementViewRepository } from "../announcement-views/announcement-views.repository";
-import { S3Service } from "../../utils/services/s3.service";
+import { S3Service } from "../../utils/services/storages/s3.service";
 import { SubscriptionRepository } from "../subscriptions/subscription.repository";
 import { generateUrl } from "../../utils/functions/utilities";
 import { invalideCache } from "../../utils/functions/invalidate-cache";
 import { cursorPage, parseCursor } from "../../utils/helpers/cursor-pagination";
-const minioService: S3Service = S3Service.getInstance();
+import { getStorageService } from "../../utils/services/storages";
+
+const storageService = getStorageService();
 const prisma: PrismaClient = DatabaseService.getPrismaClient();
 
 @injectable()
@@ -222,7 +224,7 @@ export class AnnouncementService {
         .filter((f) => removed.includes(f));
       await Promise.allSettled(
         actuallyRemoved.map((f) =>
-          minioService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, f)
+          storageService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, f)
         )
       );
     }
@@ -255,7 +257,7 @@ export class AnnouncementService {
     await Promise.all(
       files.map(async (file) => {
         if (!file.startsWith("https")) {
-          await minioService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, file);
+          await storageService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, file);
         }
       })
     );

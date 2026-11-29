@@ -6,17 +6,18 @@ import DatabaseService from "../../utils/services/database.service";
 import { Order } from "../../utils/enums/order.enum";
 import { MessageRepository } from "./message.repository";
 import { ENV } from "../../config/env";
-import { S3Service } from "../../utils/services/s3.service";
-import { cursorPage } from "../../utils/helpers/cursor-pagination";
 
+import { cursorPage } from "../../utils/helpers/cursor-pagination";
+import { getStorageService } from "@/utils/services/storages";
+
+const storageService = getStorageService();
 const prisma: PrismaClient = DatabaseService.getPrismaClient();
-const minioService: S3Service = S3Service.getInstance();
 
 @injectable()
 export class MessageService {
   constructor(
     private readonly matching: MatchingService,
-    private readonly messageRepository: MessageRepository
+    private readonly messageRepository: MessageRepository,
   ) {}
 
   async createMessage(userId: number, announcementId: number, content: string) {
@@ -66,11 +67,11 @@ export class MessageService {
   }) {
     const { limit, cursor, order, where } = params;
     const data = await this.messageRepository.getUserMessages({
-        where,
-        take: limit + 1,
-        cursor,
-        order,
-      });
+      where,
+      take: limit + 1,
+      cursor,
+      order,
+    });
     const page = cursorPage(data, limit);
     return { ...page, data: await this.buildThreadRow(page.data) };
   }
@@ -78,7 +79,7 @@ export class MessageService {
   async replyToConversation(
     conversationId: number,
     userId: number,
-    content: string
+    content: string,
   ) {
     const conversation = await this.getConversation(conversationId, userId);
     const message = await prisma.message.create({
@@ -93,9 +94,8 @@ export class MessageService {
   }
 
   async getConversation(conversationId: number, userId: number) {
-    const conversation = await this.messageRepository.getConversation(
-      conversationId
-    );
+    const conversation =
+      await this.messageRepository.getConversation(conversationId);
     if (!conversation) throw createError(404, "Conversation not found");
     if (conversation.receiverId !== userId && conversation.senderId !== userId)
       throw createError(403, "Forbidden");
@@ -106,22 +106,29 @@ export class MessageService {
     const conversation = await this.getConversation(conversationId, userId);
     const marked = await this.messageRepository.markConversationAsRead(
       conversation.id,
-      userId
+      userId,
     );
     return marked;
   }
 
-  async listThreadsForUser(userId: number, cursor: number | undefined, limit: number) {
-    const rows = await this.messageRepository.listThreadsForUser(userId, limit + 1, cursor);
-
-    const hasActiveSubscription = await this.matching.hasActiveSubscription(
-      userId
+  async listThreadsForUser(
+    userId: number,
+    cursor: number | undefined,
+    limit: number,
+  ) {
+    const rows = await this.messageRepository.listThreadsForUser(
+      userId,
+      limit + 1,
+      cursor,
     );
+
+    const hasActiveSubscription =
+      await this.matching.hasActiveSubscription(userId);
     const page = cursorPage(rows, limit);
     const threadRow = await this.buildThreadRows(
       page.data,
       userId,
-      hasActiveSubscription
+      hasActiveSubscription,
     );
     return { ...page, data: threadRow };
   }
@@ -159,7 +166,7 @@ export class MessageService {
   private async buildThreadRows(
     data: any[],
     userId: number,
-    hasActiveSubscription: boolean
+    hasActiveSubscription: boolean,
   ) {
     const threadRow = await Promise.all(
       data.map(async (c) => {
@@ -171,9 +178,9 @@ export class MessageService {
           : "Utilisateur (masqué)";
         const peerAvatar = hasActiveSubscription
           ? peer.profileImage
-            ? await minioService.generatePresignedUrl(
+            ? await storageService.generatePresignedUrl(
                 ENV.AWS_S3_DEFAULT_BUCKET,
-                peer.profileImage
+                peer.profileImage,
               )
             : ""
           : "https://placehold.co/60x60";
@@ -189,7 +196,7 @@ export class MessageService {
           lastSnippet: hasActiveSubscription ? last.content : "••••••",
           lastAt: last.createdAt,
         };
-      })
+      }),
     );
     return threadRow;
   }
@@ -216,16 +223,16 @@ export class MessageService {
           let peerAvatar = "";
           if (firstMessage.sender?.profileImage) {
             try {
-              peerAvatar = await minioService.generatePresignedUrl(
+              peerAvatar = await storageService.generatePresignedUrl(
                 ENV.AWS_S3_DEFAULT_BUCKET,
-                firstMessage.sender.profileImage
+                firstMessage.sender.profileImage,
               );
             } catch (error) {
               console.error("Erreur génération URL avatar:", error);
             }
           }
           const unreadCount = item.Messages.filter(
-            (message: any) => message.readAt === null
+            (message: any) => message.readAt === null,
           ).length;
 
           return {
@@ -250,7 +257,7 @@ export class MessageService {
             lastAt: null,
           };
         }
-      })
+      }),
     );
     return threadRow;
   }

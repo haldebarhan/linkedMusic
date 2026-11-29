@@ -20,14 +20,14 @@ import {
 } from "../../utils/functions/create-firebase-user";
 import { Role } from "../../utils/enums/role.enum";
 import { Order } from "../../utils/enums/order.enum";
-import { S3Service } from "../../utils/services/s3.service";
 import { Badge } from "../../utils/enums/badge.enum";
 import { invalideCache } from "../../utils/functions/invalidate-cache";
 import { UserRecord } from "firebase-admin/auth";
 import { cursorPage } from "../../utils/helpers/cursor-pagination";
+import { getStorageService } from "@/utils/services/storages";
 
+const storageService = getStorageService();
 const firebaseService = FirebaseService.getInstance();
-const minioService: S3Service = S3Service.getInstance();
 
 @injectable()
 export class UserService {
@@ -80,7 +80,7 @@ export class UserService {
         displayName: pseudo,
       };
       const user = await this.userRepository.create({ ...createData });
-      user.profileImage = await minioService.generatePresignedUrl(
+      user.profileImage = await storageService.generatePresignedUrl(
         ENV.AWS_S3_DEFAULT_BUCKET,
         user.profileImage,
       );
@@ -95,11 +95,11 @@ export class UserService {
       ) {
         const target = (error.meta?.target as string[])?.join(", ");
         await rollbackFirebaseUser(uid);
-        await minioService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, profileImage);
+        await storageService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, profileImage);
         throw createError(409, `${target} already exists`);
       }
       await rollbackFirebaseUser(uid);
-      await minioService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, profileImage);
+      await storageService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, profileImage);
       throw createError(500, `Failed to create user: ${error.message}`);
     }
   }
@@ -123,7 +123,7 @@ export class UserService {
   async findOne(id: number) {
     const user = await this.userRepository.findOne(id);
     if (!user) throw createError(404, "user not found");
-    user.profileImage = await minioService.generatePresignedUrl(
+    user.profileImage = await storageService.generatePresignedUrl(
       ENV.AWS_S3_DEFAULT_BUCKET,
       user.profileImage,
     );
@@ -133,7 +133,7 @@ export class UserService {
   async updateUser(id: number, data: UpdateUserDTO, profileImage?: string) {
     const user = await this.findOne(id);
     const deleteOldImagePromise = profileImage
-      ? minioService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, user.profileImage)
+      ? storageService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, user.profileImage)
       : Promise.resolve();
     await this.checkPhoneOrUsernameConflicts(data.phone, data.displayName, id);
     const updateUserPromise = this.userRepository.update(user.id, {
@@ -194,7 +194,7 @@ export class UserService {
       const provider =
         userCredential.user.reloadUserInfo.providerUserInfo[0].providerId;
       user.profileImage = user.profileImage
-        ? await minioService.generatePresignedUrl(
+        ? await storageService.generatePresignedUrl(
             ENV.AWS_S3_DEFAULT_BUCKET,
             user.profileImage,
           )
@@ -239,7 +239,7 @@ export class UserService {
     await firebaseService.setCustomUserClaims(user.uid, claims);
     authUser.profileImage = user.picture
       ? user.picture
-      : await minioService.generatePresignedUrl(
+      : await storageService.generatePresignedUrl(
           ENV.AWS_S3_DEFAULT_BUCKET,
           authUser.profileImage,
         );
@@ -339,7 +339,7 @@ export class UserService {
   private async attachProfileImageUrl(user: User): Promise<User> {
     if (!user.profileImage) return user;
 
-    const profileImageUrl = await minioService.generatePresignedUrl(
+    const profileImageUrl = await storageService.generatePresignedUrl(
       ENV.AWS_S3_DEFAULT_BUCKET,
       user.profileImage,
     );
