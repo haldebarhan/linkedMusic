@@ -5,8 +5,8 @@ import { handleError } from "../../utils/helpers/handle-error";
 import { saveSlideFiles } from "../../utils/functions/save-file";
 import { formatResponse } from "../../utils/helpers/response-formatter";
 import { paginatedResponse } from "../../utils/helpers/paginated-response";
-import { parsePaginationParams } from "@/utils/functions/utilities";
-import { AuthenticatedRequest } from "@/utils/interfaces/authenticated-request";
+import { parsePaginationParams } from "../../utils/functions/utilities";
+import { AuthenticatedRequest } from "../../utils/interfaces/authenticated-request";
 import { Role } from "../../utils/enums/role.enum"
 
 @injectable()

@@ -16,8 +16,8 @@ import {
   UpdateFieldOptionDto,
 } from "./category.dto";
 import { paginatedResponse } from "../../utils/helpers/paginated-response";
-import { AuthenticatedRequest } from "@/utils/interfaces/authenticated-request";
-import { parsePaginationParams } from "@/utils/functions/utilities";
+import { AuthenticatedRequest } from "../../utils/interfaces/authenticated-request";
+import { parsePaginationParams } from "../../utils/functions/utilities";
 
 @injectable()
 export class CategoryController {

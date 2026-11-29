@@ -5,7 +5,7 @@ import { NextFunction } from "express";
 import { FirebaseService } from "../utils/services/firebase.service";
 import { formatResponse } from "../utils/helpers/response-formatter";
 import { ENV } from "../config/env";
-import { getStorageService } from "@/utils/services/storages";
+import { getStorageService } from "../utils/services/storages";
 
 const storageService = getStorageService();
 

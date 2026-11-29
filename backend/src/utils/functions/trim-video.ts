@@ -3,7 +3,7 @@ import ffmpegPath from "@ffmpeg-installer/ffmpeg";
 import fs from "fs";
 import path from "path";
 import archiver from "archiver";
-import logger from "@/config/logger";
+import logger from "../../config/logger";
 
 ffmpeg.setFfmpegPath(ffmpegPath.path);
 

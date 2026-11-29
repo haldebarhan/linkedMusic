@@ -21,7 +21,7 @@ import { userRoom } from "../../sockets/room";
 import { EVENTS } from "../../sockets/event";
 import logger from "../../config/logger";
 import { countUnread } from "../../sockets/handlers/notification.handler";
-import { getStorageService } from "@/utils/services/storages";
+import { getStorageService } from "../../utils/services/storages";
 
 const prisma: PrismaClient = DatabaseService.getPrismaClient();
 

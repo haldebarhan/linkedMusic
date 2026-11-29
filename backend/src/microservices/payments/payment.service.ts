@@ -22,7 +22,7 @@ import { syncPaymentStatusByReference } from "../../utils/functions/sync-paiment
 import { Jeko } from "../../core/payments/Jeko/jeko";
 import { invalideCache } from "../../utils/functions/invalidate-cache";
 import { cursorPage } from "../../utils/helpers/cursor-pagination";
-import { getStorageService } from "@/utils/services/storages";
+import { getStorageService } from "../../utils/services/storages";
 
 const storageService = getStorageService();
 const prisma: PrismaClient = DatabaseService.getPrismaClient();

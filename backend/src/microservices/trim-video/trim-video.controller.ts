@@ -10,7 +10,7 @@ import {
 } from "../../utils/functions/trim-video";
 import path from "path";
 import os from "os";
-import logger from "@/config/logger";
+import logger from "../../config/logger";
 
 @injectable()
 export class TrimVideoController {

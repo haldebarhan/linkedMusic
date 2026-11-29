@@ -24,7 +24,7 @@ import {
 } from "../../microservices/categories/category.dto";
 import uploads from "../../multer-config";
 import { cache } from "../../middlewares/cache.middleware";
-import { AuthenticatedRequest } from "@/utils/interfaces/authenticated-request";
+import { AuthenticatedRequest } from "../../utils/interfaces/authenticated-request";
 
 const router: Router = Router();
 const adminController = container.resolve(AdminController);

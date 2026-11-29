@@ -2,7 +2,7 @@ import { Response, NextFunction } from "express";
 import { AuthenticatedRequest } from "../utils/interfaces/authenticated-request";
 import redisClient from "../config/redis-client";
 import crypto from "crypto";
-import logger from "@/config/logger";
+import logger from "../config/logger";
 
 interface CacheOptions {
   ttl?: number;
