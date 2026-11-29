@@ -296,7 +296,6 @@ class Server {
       const msg = reason instanceof Error ? reason.message : String(reason);
       const stack = reason instanceof Error ? reason.stack : undefined;
       logger.error("[unhandledRejection]", { msg, stack, promise: p });
-      console.log("Unhandled Rejection at:", p, "reason:", reason);
       if (shouldExit) process.exit(1);
     });
 
