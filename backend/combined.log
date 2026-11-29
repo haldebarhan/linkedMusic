@@ -1366,3 +1366,45 @@
 2026-11-29 12:53:31 dev [[32minfo[39m]: [GET] /api/announcements/search?limit=20&sortBy=createdAt&sortOrder=desc&search=aide
 2026-11-29 12:53:31 dev [[32minfo[39m]: [CACHE MISS]
 2026-11-29 12:56:54 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-11-29 15:50:02 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-11-29 15:50:02 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-11-29 15:50:03 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-11-29 15:50:03 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-11-29 15:50:03 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-11-29 15:50:03 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-11-29 15:50:30 dev [[32minfo[39m]: [GET] /api/categories
+2026-11-29 15:50:30 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-11-29 15:50:30 dev [[32minfo[39m]: [CACHE HIT]
+2026-11-29 15:50:30 dev [[32minfo[39m]: [CACHE HIT]
+2026-11-29 15:50:31 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-11-29 15:50:31 dev [[32minfo[39m]: [GET] /api/categories
+2026-11-29 15:50:31 dev [[32minfo[39m]: [CACHE HIT]
+2026-11-29 15:50:31 dev [[32minfo[39m]: [CACHE HIT]
+2026-11-29 15:50:41 dev [[32minfo[39m]: [GET] /api/announcements/search?limit=20&sortBy=createdAt&sortOrder=desc&search=test%20test%20test%20test
+2026-11-29 15:50:41 dev [[32minfo[39m]: [CACHE MISS]
+2026-11-29 15:51:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-11-29 15:51:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-11-29 15:51:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-11-29 15:52:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-11-29 15:52:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-11-29 15:52:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-11-29 15:52:27 dev [[32minfo[39m]: [GET] /api/announcements/search?limit=20&sortBy=createdAt&sortOrder=desc&search=test%20micro
+2026-11-29 15:52:27 dev [[32minfo[39m]: [CACHE MISS]
+2026-11-29 15:52:31 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-11-29 15:52:31 dev [[32minfo[39m]: [CACHE HIT]
+2026-11-29 15:52:31 dev [[32minfo[39m]: [GET] /api/categories
+2026-11-29 15:52:31 dev [[32minfo[39m]: [CACHE HIT]
+2026-11-29 15:53:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-11-29 15:53:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-11-29 15:53:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-11-29 15:54:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-11-29 15:54:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-11-29 15:54:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-11-29 15:55:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-11-29 15:55:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-11-29 15:55:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-11-29 15:55:11 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-11-29 15:55:11 dev [[32minfo[39m]: [GET] /api/categories
+2026-11-29 15:55:11 dev [[32minfo[39m]: [CACHE HIT]
+2026-11-29 15:55:11 dev [[32minfo[39m]: [CACHE HIT]
+2026-11-29 15:55:41 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
