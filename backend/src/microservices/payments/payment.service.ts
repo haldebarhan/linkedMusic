@@ -18,14 +18,14 @@ import DatabaseService from "../../utils/services/database.service";
 import { addDays } from "date-fns";
 import { SubscribeOption } from "../subscriptions/dto/plan.dto";
 import { Order } from "../../utils/enums/order.enum";
-import { S3Service } from "../../utils/services/s3.service";
 import { syncPaymentStatusByReference } from "../../utils/functions/sync-paiment-status";
 import { Jeko } from "../../core/payments/Jeko/jeko";
 import { invalideCache } from "../../utils/functions/invalidate-cache";
 import { cursorPage } from "../../utils/helpers/cursor-pagination";
+import { getStorageService } from "@/utils/services/storages";
 
+const storageService = getStorageService();
 const prisma: PrismaClient = DatabaseService.getPrismaClient();
-const minioService: S3Service = S3Service.getInstance();
 
 @injectable()
 export class PaymentService {
@@ -92,7 +92,7 @@ export class PaymentService {
       );
       return user;
     });
-    user.profileImage = await minioService.generatePresignedUrl(
+    user.profileImage = await storageService.generatePresignedUrl(
       ENV.AWS_S3_DEFAULT_BUCKET,
       user.profileImage
     );

@@ -1,6 +1,6 @@
 import fs from "fs";
-import logger from "../../config/logger";
-import { ENV } from "../../config/env";
+import logger from "../../../config/logger";
+import { ENV } from "../../../config/env";
 
 import {
   S3Client,
@@ -11,8 +11,9 @@ import {
   DeleteObjectCommand,
 } from "@aws-sdk/client-s3";
 import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
+import { IStorageService } from "./istorage-service";
 
-export class S3Service {
+export class S3Service implements IStorageService {
   private readonly s3Client: S3Client;
   private static instance: S3Service;
 
@@ -75,7 +76,7 @@ export class S3Service {
             CreateBucketConfiguration: {
               LocationConstraint: ENV.AWS_REGION as any,
             },
-          })
+          }),
         );
         logger.info(`Bucket ${bucketName} créé avec succès.`);
       } else {
@@ -100,7 +101,7 @@ export class S3Service {
     bucketName: string,
     objectName: string,
     fileBuffer: Buffer,
-    metaData?: Record<string, string>
+    metaData?: Record<string, string>,
   ): Promise<void> {
     try {
       // En prod, tu peux enlever ça et considérer que le bucket existe toujours
@@ -113,16 +114,16 @@ export class S3Service {
           Body: fileBuffer,
           ContentType: metaData?.["Content-Type"],
           Metadata: metaData,
-        })
+        }),
       );
 
       logger.info(
-        `Fichier ${objectName} uploadé avec succès dans ${bucketName} (S3).`
+        `Fichier ${objectName} uploadé avec succès dans ${bucketName} (S3).`,
       );
     } catch (error: any) {
       logger.error(
         `Erreur lors de l'upload de ${objectName} dans ${bucketName} (S3)`,
-        { error: error?.message }
+        { error: error?.message },
       );
       throw error;
     }
@@ -134,14 +135,14 @@ export class S3Service {
   async downloadFile(
     bucketName: string,
     objectName: string,
-    downloadPath: string
+    downloadPath: string,
   ): Promise<void> {
     try {
       const response = await this.s3Client.send(
         new GetObjectCommand({
           Bucket: bucketName,
           Key: objectName,
-        })
+        }),
       );
 
       const bodyStream = response.Body as NodeJS.ReadableStream;
@@ -152,14 +153,14 @@ export class S3Service {
           .pipe(writeStream)
           .on("finish", () => {
             logger.info(
-              `Fichier ${objectName} téléchargé avec succès dans ${downloadPath}`
+              `Fichier ${objectName} téléchargé avec succès dans ${downloadPath}`,
             );
             resolve();
           })
           .on("error", (err) => {
             logger.error(
               `Erreur lors du téléchargement de ${objectName} vers ${downloadPath}`,
-              { error: err.message }
+              { error: err.message },
             );
             reject(err);
           });
@@ -181,10 +182,10 @@ export class S3Service {
         new DeleteObjectCommand({
           Bucket: bucketName,
           Key: objectName,
-        })
+        }),
       );
       logger.info(
-        `Fichier ${objectName} supprimé avec succès de ${bucketName} (S3).`
+        `Fichier ${objectName} supprimé avec succès de ${bucketName} (S3).`,
       );
     } catch (error: any) {
       logger.error(`Erreur lors de la suppression de ${objectName} (S3)`, {
@@ -200,7 +201,7 @@ export class S3Service {
   async generatePresignedUrl(
     bucketName: string,
     objectName: string,
-    expiry: number = 24 * 60 * 60
+    expiry: number = 24 * 60 * 60,
   ): Promise<string> {
     try {
       const url = await getSignedUrl(
@@ -209,7 +210,7 @@ export class S3Service {
           Bucket: bucketName,
           Key: objectName,
         }),
-        { expiresIn: expiry }
+        { expiresIn: expiry },
       );
 
       logger.info(`URL pré-signée générée avec succès pour ${objectName} (S3)`);
@@ -219,7 +220,7 @@ export class S3Service {
         `Erreur lors de la génération de l'URL pour ${objectName} (S3)`,
         {
           error: error?.message,
-        }
+        },
       );
       throw error;
     }
@@ -231,7 +232,7 @@ export class S3Service {
   async presignGetUrl(
     bucketName: string,
     objectName: string,
-    expiry: number = 24 * 60 * 60
+    expiry: number = 24 * 60 * 60,
   ) {
     return this.generatePresignedUrl(bucketName, objectName, expiry);
   }

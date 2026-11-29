@@ -1,3 +1,12 @@
+CREATE EXTENSION IF NOT EXISTS pg_trgm;
+
+-- CreateTable
+CREATE TABLE "Card" (
+    "id" SERIAL NOT NULL,
+
+    CONSTRAINT "Card_pkey" PRIMARY KEY ("id")
+);
+
 -- CreateIndex
 CREATE INDEX "ann_field_values_fieldId_value_text_idx" ON "ann_field_values"("fieldId", "value_text");
 
