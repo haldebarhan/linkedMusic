@@ -94,11 +94,11 @@ class Server {
     this.config();
     this.routes();
     this.setupErrorHandling();
-    // startSubscriptionDailyCron();
-    // startCheckSubscriptionStatus();
-    // startAnnouncementHighlightedCron();
-    // startUpgradeUsersBadge();
-    // startAlertAdminJob();
+    startSubscriptionDailyCron();
+    startCheckSubscriptionStatus();
+    startAnnouncementHighlightedCron();
+    startUpgradeUsersBadge();
+    startAlertAdminJob();
   }
 
   config() {
@@ -280,14 +280,14 @@ class Server {
         const payload =
           ENV.NODE_ENV === "production"
             ? {
-              error: "Erreur interne du serveur",
-              timestamp: new Date().toISOString(),
-            }
+                error: "Erreur interne du serveur",
+                timestamp: new Date().toISOString(),
+              }
             : {
-              error: err?.message,
-              stack: err?.stack,
-              timestamp: new Date().toISOString(),
-            };
+                error: err?.message,
+                stack: err?.stack,
+                timestamp: new Date().toISOString(),
+              };
         res.status(500).json(payload);
       },
     );
