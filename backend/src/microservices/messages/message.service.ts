@@ -8,7 +8,7 @@ import { MessageRepository } from "./message.repository";
 import { ENV } from "../../config/env";
 
 import { cursorPage } from "../../utils/helpers/cursor-pagination";
-import { getStorageService } from "@/utils/services/storages";
+import { getStorageService } from "../../utils/services/storages";
 
 const storageService = getStorageService();
 const prisma: PrismaClient = DatabaseService.getPrismaClient();

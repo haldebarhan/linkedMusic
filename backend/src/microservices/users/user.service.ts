@@ -24,7 +24,7 @@ import { Badge } from "../../utils/enums/badge.enum";
 import { invalideCache } from "../../utils/functions/invalidate-cache";
 import { UserRecord } from "firebase-admin/auth";
 import { cursorPage } from "../../utils/helpers/cursor-pagination";
-import { getStorageService } from "@/utils/services/storages";
+import { getStorageService } from "../../utils/services/storages";
 
 const storageService = getStorageService();
 const firebaseService = FirebaseService.getInstance();

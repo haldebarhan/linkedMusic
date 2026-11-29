@@ -1,4 +1,4 @@
-import logger from "@/config/logger";
+import logger from "../../config/logger";
 import redisClient from "../../config/redis-client";
 
 export const invalideCache = async (input: string) => {

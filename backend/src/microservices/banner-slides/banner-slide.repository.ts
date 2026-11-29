@@ -1,7 +1,7 @@
 import DatabaseService from "../../utils/services/database.service";
 import { PrismaClient, BannerSlide } from "@prisma/client";
 import { injectable } from "tsyringe";
-import { BaseRepository } from "@/utils/classes/base.repository";
+import { BaseRepository } from "../../utils/classes/base.repository";
 
 const prisma: PrismaClient = DatabaseService.getPrismaClient();
 

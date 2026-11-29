@@ -1,4 +1,4 @@
-import { AuthenticatedRequest } from "@/utils/interfaces/authenticated-request";
+import { AuthenticatedRequest } from "../../utils/interfaces/authenticated-request";
 import { AnnouncementController } from "../../microservices/annoncements/announcement.controller";
 import { BannerSlideController } from "../../microservices/banner-slides/banner-slide.controller";
 import { CatalogueController } from "../../microservices/catalogues/catalogue.controller";

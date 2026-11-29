@@ -5,8 +5,8 @@ import { ENV } from "../../config/env";
 import { invalideCache } from "../../utils/functions/invalidate-cache";
 import { cursorPage } from "../../utils/helpers/cursor-pagination";
 import { Order } from "../../utils/enums/order.enum";
-import { normalizeMediaType } from "@/utils/functions/utilities";
-import { getStorageService } from "@/utils/services/storages";
+import { normalizeMediaType } from "../../utils/functions/utilities";
+import { getStorageService } from "../../utils/services/storages";
 const storageService = getStorageService();
 
 
