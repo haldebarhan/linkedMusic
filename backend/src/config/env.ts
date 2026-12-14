@@ -1,8 +1,40 @@
 import dotenv from "dotenv";
 import path from "path";
+import fs from "fs";
 
-const envFile = process.env.NODE_ENV ? `.env.${process.env.NODE_ENV}` : ".env";
-dotenv.config({ path: path.resolve(process.cwd(), envFile) });
+const rootDir = process.cwd();
+
+// Chargement initial de NODE_ENV depuis .env
+const defaultEnvPath = path.resolve(rootDir, ".env");
+
+const defaultEnv = fs.existsSync(defaultEnvPath)
+  ? dotenv.parse(fs.readFileSync(defaultEnvPath))
+  : {};
+
+const nodeEnv = process.env.NODE_ENV || defaultEnv.NODE_ENV || "development";
+
+// Fichier spécifique à l'environnement
+const envPath = path.resolve(rootDir, `.env.${nodeEnv}`);
+
+// Chargement par ordre de priorité
+const envFiles = [envPath, defaultEnvPath];
+
+for (const file of envFiles) {
+  if (fs.existsSync(file)) {
+    const result = dotenv.config({
+      path: file,
+      override: false,
+    });
+
+    if (result.error) {
+      throw result.error;
+    }
+
+    console.info(`✅ Configuration chargée : ${file}`);
+  }
+}
+
+process.env.NODE_ENV = nodeEnv;
 
 /**
  * Vérifie si une variable d'environnement requise est définie.
@@ -12,16 +44,18 @@ dotenv.config({ path: path.resolve(process.cwd(), envFile) });
  */
 const getEnv = (key: string, required: boolean = true): string => {
   const value = process.env[key];
-  if (!value && required) {
+
+  if (!value?.trim() && required) {
     throw new Error(
       `❌ Erreur: La variable d'environnement '${key}' est requise mais non définie.`,
     );
   }
+
   return value ?? "";
 };
 
 export const ENV = {
-  NODE_ENV: getEnv("NODE_ENV", false) || "development",
+  NODE_ENV: getEnv("NODE_ENV", false) || "dev",
   PORT: getEnv("PORT", false) || "3000",
   SERVER_URL: getEnv("SERVER_URL"),
   LOG_LEVEL: getEnv("LOG_LEVEL"),
