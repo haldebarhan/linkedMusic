@@ -4,23 +4,42 @@
     <div class="row align-items-center">
       <!-- Barre de recherche (Desktop et Mobile) -->
       <div class="col-lg-6 col-12">
-        <form [formGroup]="form">
+        <form [formGroup]="form" (ngSubmit)="onSubmit()">
           <div class="input-group">
             <input
               type="text"
               class="form-control search"
               placeholder="Précisez vos besoins "
               formControlName="query"
+              aria-label="Rechercher une annonce"
             />
+            <button
+              class="btn voice-search-button"
+              type="button"
+              [class.is-listening]="isListening"
+              [attr.aria-label]="isListening ? 'Arrêter la recherche vocale' : 'Rechercher par la voix'"
+              [attr.aria-pressed]="isListening"
+              [disabled]="!isVoiceSearchSupported"
+              (click)="toggleVoiceSearch()"
+              title="Rechercher par la voix"
+            >
+              <i class="fas fa-microphone" [class.fa-beat-fade]="isListening"></i>
+            </button>
             <button
               style="background-color: #335c67; color: #fff; border-left: none"
               class="btn"
-              type="button"
-              (click)="onSubmit()"
+              type="submit"
+              aria-label="Lancer la recherche"
             >
               <i class="fas fa-search"></i>
             </button>
           </div>
+          <p *ngIf="isListening" class="voice-search-status mb-0" aria-live="polite">
+            Je vous écoute…
+          </p>
+          <p *ngIf="voiceSearchError" class="voice-search-error mb-0" role="alert">
+            {{ voiceSearchError }}
+          </p>
         </form>
       </div>
 
