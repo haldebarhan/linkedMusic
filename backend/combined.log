@@ -1408,3 +1408,16 @@
 2026-11-29 15:55:11 dev [[32minfo[39m]: [CACHE HIT]
 2026-11-29 15:55:11 dev [[32minfo[39m]: [CACHE HIT]
 2026-11-29 15:55:41 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-14 14:59:59 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-14 15:00:00 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-14 15:00:00 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-14 15:00:00 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-14 15:00:00 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-14 15:00:00 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-14 15:01:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:01:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:01:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:02:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:02:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:02:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:02:09 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
