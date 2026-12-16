@@ -22,7 +22,7 @@ const firebaseAuthClient = getAuth(firebaseClientApp);
 export class FirebaseService {
   private static instance: FirebaseService;
   private constructor() {
-    if (firebase.app.length > 0) {
+    if (firebase.apps.length === 0) {
       firebase.initializeApp({
         credential: firebase.credential.cert(
           JSON.parse(ENV.FIREBASE_SERVICE_ACCOUNT),

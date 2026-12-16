@@ -1421,3 +1421,1549 @@
 2026-12-14 15:02:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
 2026-12-14 15:02:00 dev [[32minfo[39m]: ✅ Job terminé
 2026-12-14 15:02:09 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-14 15:30:29 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-14 15:30:30 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-14 15:30:30 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-14 15:30:30 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-14 15:30:30 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-14 15:30:30 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-14 15:31:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:31:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:31:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:32:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:32:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:32:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:33:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:33:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:33:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:34:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:34:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:34:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:34:09 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-14 15:34:09 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-14 15:34:09 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-14 15:34:09 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-14 15:35:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:35:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:35:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:36:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:36:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:36:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:37:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:37:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:37:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:37:21 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-14 15:37:21 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-14 15:38:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:38:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:38:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:39:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:39:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:39:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:40:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:40:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:40:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:41:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:41:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:41:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:42:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:42:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:42:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:43:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:43:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:43:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:44:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:44:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:44:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:45:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:45:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:45:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:46:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:46:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:46:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:47:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:47:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:47:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:48:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:48:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:48:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:49:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:49:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:49:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:50:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:50:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:50:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:51:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:51:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:51:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:52:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:52:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:52:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:53:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:53:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:53:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:54:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:54:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:54:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:55:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:55:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:55:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:56:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:56:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:56:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:57:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:57:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:57:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:58:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:58:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:58:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 15:59:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 15:59:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 15:59:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:00:00 dev [[32minfo[39m]: 🔁 Job démarré : Alert d'Annonces à valider
+2026-12-14 16:00:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:00:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:00:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:00:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:01:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:01:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:01:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:02:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:02:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:02:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:03:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:03:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:03:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:04:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:04:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:04:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:05:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:05:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:05:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:06:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:06:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:06:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:07:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:07:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:07:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:08:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:08:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:08:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:09:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:09:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:09:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:10:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:10:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:10:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:11:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:11:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:11:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:12:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:12:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:12:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:13:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:13:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:13:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:14:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:14:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:14:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:15:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:15:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:15:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:16:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:16:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:16:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:17:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:17:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:17:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:18:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:18:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:18:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:19:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:19:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:19:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:20:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:20:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:20:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:21:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:21:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:21:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:22:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:22:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:22:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:23:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:23:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:23:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:24:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:24:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:24:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:25:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:25:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:25:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:26:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:26:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:26:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:27:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:27:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:27:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:28:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:28:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:28:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:29:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:29:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:29:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:30:00 dev [[32minfo[39m]: 🔁 Job démarré : Alert d'Annonces à valider
+2026-12-14 16:30:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:30:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:30:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:30:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:31:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:31:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:31:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:32:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:32:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:32:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:33:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:33:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:33:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:34:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:34:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:34:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:35:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:35:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:35:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:36:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:36:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:36:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:37:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:37:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:37:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:38:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:38:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:38:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:39:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:39:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:39:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:40:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:40:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:40:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:41:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:41:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:41:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:42:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:42:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:42:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:43:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:43:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:43:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:44:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:44:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:44:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:45:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:45:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:45:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:46:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:46:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:46:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:47:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:47:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:47:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:48:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:48:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:48:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:49:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:49:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:49:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:50:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:50:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:50:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:51:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:51:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:51:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 16:52:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 16:52:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 16:52:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:13:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:13:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:13:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:21:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:21:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:21:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:22:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:22:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:22:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:23:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:23:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:23:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:24:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:24:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:24:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:25:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:25:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:25:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:26:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:26:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:26:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:27:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:27:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:27:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:28:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:28:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:28:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:29:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:29:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:29:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:30:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:30:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:30:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:30:00 dev [[32minfo[39m]: 🔁 Job démarré : Alert d'Annonces à valider
+2026-12-14 17:30:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:31:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:31:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:31:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:32:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:32:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:32:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:33:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:33:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:33:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:34:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:34:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:34:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:35:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:35:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:35:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 17:51:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 17:51:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 17:51:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:02:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:02:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:02:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:03:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:03:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:03:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:04:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:04:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:04:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:05:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:05:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:05:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:06:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:06:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:06:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:07:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:07:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:07:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:08:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:08:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:08:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:09:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:09:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:09:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:10:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:10:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:10:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:11:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:11:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:11:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:12:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:12:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:12:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:13:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:13:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:13:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:14:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:14:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:14:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:33:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:33:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:33:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 18:42:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 18:42:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 18:42:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 19:34:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 19:34:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 19:34:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 19:35:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 19:35:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 19:35:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 19:36:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 19:36:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 19:36:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 19:49:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 19:49:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 19:49:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 20:16:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 20:16:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 20:16:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 21:17:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 21:17:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 21:17:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 22:18:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 22:18:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 22:18:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 22:26:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 22:26:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 22:26:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 22:42:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 22:42:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 22:42:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 22:53:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 22:53:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 22:53:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 23:10:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 23:10:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 23:10:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 23:19:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 23:19:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 23:19:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 23:20:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 23:20:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 23:20:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 23:31:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 23:31:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 23:31:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-14 23:47:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-14 23:47:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-14 23:47:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-15 00:03:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-15 00:03:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-15 00:03:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-15 00:11:57 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 00:14:26 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 00:14:26 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 00:14:27 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 00:14:27 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 00:14:27 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 00:14:27 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 00:14:36 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 00:14:36 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 00:14:36 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 00:14:36 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 00:14:50 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 00:16:31 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 00:16:32 dev [[31merror[39m]: [unhandledRejection]
+2026-12-15 00:18:08 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 00:18:08 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 00:18:09 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 00:18:09 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 00:18:09 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 00:18:09 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 00:18:32 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 00:18:34 dev [[31merror[39m]: [unhandledRejection]
+2026-12-15 00:20:50 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 00:22:06 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 00:22:08 dev [[31merror[39m]: [unhandledRejection]
+2026-12-15 00:22:59 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 00:31:05 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 00:31:06 dev [[31merror[39m]: [unhandledRejection]
+2026-12-15 00:32:41 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 00:32:41 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 00:32:42 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 00:32:42 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 00:32:42 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 00:32:42 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 00:32:53 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 00:32:55 dev [[31merror[39m]: [unhandledRejection]
+2026-12-15 00:33:22 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 00:33:22 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 00:33:23 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 00:33:23 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 00:33:23 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 00:33:23 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 00:33:54 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 00:33:56 dev [[31merror[39m]: [unhandledRejection]
+2026-12-15 00:46:00 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 00:46:28 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 00:46:50 dev [[32minfo[39m]: [GET] /api/auth/activate
+2026-12-15 00:46:50 dev [[32minfo[39m]: [GET] /favicon.ico
+2026-12-15 00:52:39 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 00:52:39 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 00:52:40 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 00:52:40 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 00:52:40 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 00:52:40 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 00:52:49 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 00:52:49 dev [[31merror[39m]: Error verifying token:  jwt expired
+2026-12-15 00:53:21 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 00:53:22 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 00:53:22 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 00:53:22 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 00:53:22 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 00:53:22 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 00:54:08 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 00:54:08 dev [[31merror[39m]: Error verifying token:  jwt expired
+2026-12-15 00:55:22 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 00:55:22 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 00:55:22 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 00:55:22 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 00:55:55 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 00:56:08 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 00:57:30 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 10:36:13 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 10:36:14 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 10:36:14 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 10:36:14 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 10:36:14 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 10:36:14 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 10:38:05 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 10:38:05 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 10:38:06 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 10:38:06 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 10:38:06 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 10:38:06 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 10:38:22 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 10:38:22 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 10:38:23 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 10:38:23 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 10:38:23 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 10:38:23 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 10:38:31 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 10:38:31 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 10:38:32 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 10:38:32 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 10:38:32 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 10:38:32 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 10:38:40 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 10:38:40 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 10:38:40 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 10:38:40 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 10:41:45 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 10:42:48 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 10:42:52 dev [[31merror[39m]: [unhandledRejection]
+2026-12-15 10:46:14 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 10:47:43 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 10:52:33 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 10:52:34 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 10:52:35 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 10:52:35 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 10:52:35 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 10:52:35 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 10:52:59 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 10:53:58 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 10:53:59 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 10:53:59 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 10:53:59 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 10:53:59 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 10:53:59 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 10:54:08 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 10:54:08 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 10:54:08 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 10:54:08 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 10:54:10 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 10:54:10 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 10:54:10 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 10:54:10 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 10:55:07 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 10:55:34 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 10:56:05 dev [[32minfo[39m]: [GET] /api/auth/activate
+2026-12-15 10:58:21 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 10:58:21 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 10:58:22 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 10:58:22 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 10:58:22 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 10:58:22 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 10:58:37 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 10:58:37 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 10:58:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 10:58:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 10:59:48 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 11:00:11 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 11:02:37 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:02:37 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:02:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:02:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:02:39 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:02:39 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:02:39 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:02:39 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:03:44 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 11:04:13 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 11:04:16 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 11:04:19 dev [[32minfo[39m]: user [id: 11] join room [user:11]
+2026-12-15 11:04:24 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:04:24 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:04:24 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:04:24 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:06:35 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:06:35 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:06:35 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:06:35 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:08:37 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:08:37 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:08:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:08:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:08:57 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:08:58 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:08:58 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:08:58 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:08:58 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:08:58 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 11:12:15 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:12:15 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:12:15 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:12:15 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:14:20 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:14:20 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:14:21 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:14:21 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:14:21 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:14:21 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 11:14:34 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:14:34 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:14:35 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:14:35 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:14:35 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:14:35 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 11:15:21 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:15:21 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:15:22 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:15:22 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:15:22 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:15:22 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 11:15:56 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:15:56 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:15:56 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:15:56 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:16:37 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:16:37 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:16:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:16:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:17:18 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 11:17:41 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:17:41 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:17:41 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:17:41 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:17:47 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 11:17:47 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:17:47 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:17:47 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:17:47 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:17:51 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 11:17:51 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:17:51 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:17:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:17:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:17:53 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:17:53 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:17:53 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:17:53 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:17:56 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 11:18:49 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:18:49 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:18:50 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:18:50 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:18:50 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:18:50 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 11:18:57 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 11:19:28 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 11:22:37 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:22:37 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:22:38 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:22:38 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:22:38 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:22:38 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 11:23:06 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 11:23:06 dev [[31merror[39m]: Error verifying token:  jwt expired
+2026-12-15 11:23:29 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:23:29 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:23:29 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:23:29 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:24:04 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 11:24:27 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 11:24:45 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 11:24:47 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 11:24:47 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 11:24:47 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 11:24:47 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 11:24:52 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:24:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:24:52 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:24:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:25:48 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 11:26:39 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 11:26:59 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:26:59 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:27:00 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:27:00 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:27:00 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:27:00 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 11:27:10 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 11:27:14 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 11:27:15 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 11:27:15 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 11:27:15 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 11:27:15 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:27:15 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:27:15 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:27:15 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:30:29 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:30:29 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:30:30 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:30:30 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:30:30 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:30:30 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 11:31:36 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:31:36 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:31:37 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:31:37 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:31:37 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:31:37 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 11:31:49 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:31:49 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:31:49 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:31:49 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:32:15 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 11:32:46 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 11:32:49 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 11:32:50 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 11:32:50 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 11:32:50 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 11:33:00 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:33:00 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:33:00 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:33:00 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:43:11 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:43:11 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:43:11 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:43:11 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:57:52 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 11:57:52 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 11:57:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:57:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 11:59:42 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 11:59:42 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 11:59:43 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 11:59:43 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 11:59:43 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 11:59:43 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:02:37 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:02:37 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:02:38 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:02:38 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:02:38 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:02:38 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:02:48 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:02:48 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:02:49 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:02:49 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:02:49 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:02:49 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:03:28 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:03:29 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:03:29 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:03:29 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:03:29 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:03:29 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:04:30 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:04:30 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:04:30 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:04:30 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:04:54 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 12:05:13 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 12:06:13 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:06:14 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:06:14 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:06:14 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:06:14 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:06:14 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:07:17 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:07:17 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:07:17 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:07:17 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:07:39 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 12:08:28 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 12:08:30 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:08:32 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 12:08:32 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 12:08:32 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 12:08:37 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:08:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:08:37 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:08:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:09:46 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:09:46 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:09:46 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:09:46 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:11:12 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:11:13 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:11:13 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:11:13 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:11:13 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:11:13 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:11:38 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:11:38 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:11:39 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:11:39 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:11:39 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:11:39 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:12:39 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:12:39 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:12:39 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:12:39 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:14:27 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:14:28 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:14:29 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:14:29 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:14:29 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:14:29 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:17:12 dev [[32minfo[39m]: [POST] /api/auth/register
+2026-12-15 12:17:54 dev [[32minfo[39m]: [POST] /api/auth/activate
+2026-12-15 12:18:00 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:18:02 dev [[32minfo[39m]: user [id: 19] join room [user:19]
+2026-12-15 12:18:07 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:18:07 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:18:07 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:18:07 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:19:20 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:19:20 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:19:20 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:19:20 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:19:25 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 12:19:25 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:19:25 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:19:25 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:19:25 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:19:31 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 12:19:35 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:19:35 dev [[32minfo[39m]: user [id: 19] join room [user:19]
+2026-12-15 12:19:39 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:19:39 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 12:19:39 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 12:19:48 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 12:19:51 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 12:19:59 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 12:20:02 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:20:02 dev [[32minfo[39m]: user [id: 19] join room [user:19]
+2026-12-15 12:20:02 dev [[32minfo[39m]: [GET] /api/users/dashboard
+2026-12-15 12:20:07 dev [[32minfo[39m]: [GET] /api/users/payments?limit=10&sortBy=date&status=ALL&sortOrder=desc
+2026-12-15 12:20:07 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:20:14 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:20:37 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 12:20:37 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:20:37 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:20:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:20:37 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:20:42 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 12:20:56 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:20:57 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:20:58 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:20:58 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:20:58 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:20:58 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:21:12 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:21:12 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:21:12 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:21:12 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:21:21 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 12:21:24 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:21:25 dev [[32minfo[39m]: user [id: 19] join room [user:19]
+2026-12-15 12:21:31 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:21:31 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 12:21:31 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 12:21:33 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 12:22:29 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 12:22:39 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 12:22:41 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:22:41 dev [[32minfo[39m]: user [id: 19] join room [user:19]
+2026-12-15 12:22:41 dev [[32minfo[39m]: [GET] /api/users/dashboard
+2026-12-15 12:22:50 dev [[32minfo[39m]: [GET] /api/users/payments?limit=10&sortBy=date&status=ALL&sortOrder=desc
+2026-12-15 12:22:50 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:22:53 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:22:56 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:22:56 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:22:56 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:22:56 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:22:59 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:22:59 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 12:22:59 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 12:23:00 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 12:23:15 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:23:15 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:23:15 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:23:15 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:23:29 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 12:23:54 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 12:24:10 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:24:10 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:24:11 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:24:11 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:24:11 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:24:11 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:24:19 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 12:27:25 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 12:27:28 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:27:28 dev [[32minfo[39m]: user [id: 19] join room [user:19]
+2026-12-15 12:27:28 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:27:28 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:27:28 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:27:28 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:27:36 dev [[32minfo[39m]: [GET] /api/catalog/categories
+2026-12-15 12:27:36 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:27:37 dev [[32minfo[39m]: [GET] /api/admin/catalog/fields
+2026-12-15 12:27:37 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:27:38 dev [[32minfo[39m]: [GET] /api/admin/subscription-plans
+2026-12-15 12:27:38 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:27:39 dev [[32minfo[39m]: [GET] /api/admin/banner-slides
+2026-12-15 12:27:39 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:27:40 dev [[32minfo[39m]: [GET] /api/admin/users
+2026-12-15 12:27:40 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:27:56 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:27:56 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 12:27:56 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 12:27:59 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 12:35:42 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 12:35:42 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 12:35:43 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 12:35:43 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 12:35:43 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 12:35:43 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 12:40:54 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 12:41:01 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:41:02 dev [[32minfo[39m]: user [id: 19] join room [user:19]
+2026-12-15 12:41:02 dev [[32minfo[39m]: [GET] /api/users/payments?limit=10&sortBy=date&status=ALL&sortOrder=desc
+2026-12-15 12:41:02 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 12:41:07 dev [[32minfo[39m]: [GET] /api/users/dashboard
+2026-12-15 12:41:12 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 12:41:16 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 12:41:16 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:41:16 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:41:16 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:41:16 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:41:16 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 12:41:16 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:41:16 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:41:16 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 12:41:29 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 12:54:24 dev [[32minfo[39m]: [GET] /banner-slides
+2026-12-15 12:55:41 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 12:55:41 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 13:00:59 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 13:00:59 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 13:00:59 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 13:00:59 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 13:01:33 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 13:01:33 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 13:01:33 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 13:01:33 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 13:02:21 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 14:50:50 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 14:51:02 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 14:51:02 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 14:51:03 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 14:51:03 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 14:51:03 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 14:51:03 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 14:53:29 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 14:53:34 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 14:56:39 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 14:56:40 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 14:56:41 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 14:56:41 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 14:56:41 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 14:56:41 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 14:58:48 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 15:01:42 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 15:01:42 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 15:01:43 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 15:01:43 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 15:01:43 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 15:01:43 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 15:03:38 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 15:03:48 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 15:03:48 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 15:03:49 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 15:03:49 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 15:03:49 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 15:03:49 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 15:05:18 dev [[32minfo[39m]: [POST] /api/auth/register/social
+2026-12-15 15:07:33 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 15:07:34 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 15:07:34 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 15:07:34 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 15:07:34 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 15:07:34 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 15:08:09 dev [[32minfo[39m]: [POST] /api/auth/register/social
+2026-12-15 15:09:51 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 15:09:51 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 15:09:52 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 15:09:52 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 15:09:52 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 15:09:52 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 15:11:09 dev [[32minfo[39m]: [POST] /api/auth/register/social
+2026-12-15 15:11:11 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 15:11:11 dev [[32minfo[39m]: user [id: 20] join room [user:20]
+2026-12-15 15:11:13 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:11:13 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:11:13 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 15:11:13 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 15:16:08 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:16:08 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:16:08 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:16:08 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:29:18 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 15:29:19 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 15:29:20 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 15:29:20 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 15:29:20 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 15:29:20 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 15:29:48 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 15:29:48 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 15:29:49 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 15:29:49 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 15:29:49 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 15:29:49 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 15:32:43 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 15:32:43 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 15:32:44 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 15:32:44 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 15:32:44 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 15:32:44 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 15:32:50 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 15:32:50 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:32:50 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:32:50 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:32:50 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:33:01 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 15:33:01 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:33:01 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:33:01 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:33:01 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:33:03 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:33:03 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:33:03 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:33:03 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:33:45 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 15:33:51 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 15:33:51 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:33:51 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:33:51 dev [[32minfo[39m]: user [id: 20] join room [user:20]
+2026-12-15 15:33:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:33:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:35:37 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 15:35:38 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 15:35:39 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 15:35:39 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 15:35:39 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 15:35:39 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 15:35:40 dev [[32minfo[39m]: user [id: 20] join room [user:20]
+2026-12-15 15:35:56 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:35:56 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:35:56 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:35:56 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:35:58 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 15:35:58 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:35:58 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:35:58 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:35:58 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:36:02 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 15:36:02 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:36:02 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:36:02 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:36:02 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:36:03 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:36:03 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:36:03 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:36:03 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:36:18 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 15:36:20 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 15:36:20 dev [[32minfo[39m]: user [id: 20] join room [user:20]
+2026-12-15 15:37:16 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 15:37:17 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 15:37:17 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 15:37:17 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 15:37:17 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 15:37:17 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 15:37:22 dev [[32minfo[39m]: user [id: 20] join room [user:20]
+2026-12-15 15:39:50 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 15:39:50 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 15:39:50 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 15:39:50 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:10:28 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 16:10:29 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 16:10:29 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 16:10:29 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 16:10:29 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 16:10:29 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 16:12:00 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 16:12:40 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 16:13:55 dev [[32minfo[39m]: [POST] /api/auth/register/social
+2026-12-15 16:13:56 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 16:13:57 dev [[32minfo[39m]: user [id: 21] join room [user:21]
+2026-12-15 16:13:58 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:13:58 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:13:58 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:13:58 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:07 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:14:07 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:07 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:14:07 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:12 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 16:14:29 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 16:14:29 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 16:14:30 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 16:14:30 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 16:14:30 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 16:14:30 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 16:14:39 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:14:39 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:14:39 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 16:14:39 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 16:14:48 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:14:48 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:14:48 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:48 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:57 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:14:57 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:14:57 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:57 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:58 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:14:58 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:14:58 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:58 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:58 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:14:58 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:14:58 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:58 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:59 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:14:59 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:14:59 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:14:59 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:18:36 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:18:36 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:18:36 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:18:36 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:27:33 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:27:33 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:27:33 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:27:33 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:28:14 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:28:14 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:28:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:28:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:33:04 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:33:04 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:33:04 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:33:04 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:54:23 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 16:54:23 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:54:23 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:54:23 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:54:23 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:54:36 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 16:54:36 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:54:36 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:54:36 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:54:36 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:54:48 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 16:55:00 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 16:55:00 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 16:55:01 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 16:55:01 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 16:55:01 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 16:55:01 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 16:55:10 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:55:10 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:55:10 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 16:55:10 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 16:55:34 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 16:55:37 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-15 16:55:52 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 16:55:53 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 16:55:53 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 16:55:53 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 16:55:53 dev [[32minfo[39m]: user [id: 21] join room [user:21]
+2026-12-15 16:55:53 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 16:55:53 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:01:41 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 17:01:41 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 17:01:42 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 17:01:42 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 17:01:42 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 17:01:42 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 17:01:45 dev [[32minfo[39m]: user [id: 21] join room [user:21]
+2026-12-15 17:01:52 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:01:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:01:52 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:01:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:01:59 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-15 17:02:17 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-15 17:02:18 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-15 17:02:18 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-15 17:02:18 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-15 17:02:18 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-15 17:02:18 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-15 17:02:27 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:02:27 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:02:27 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 17:02:27 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 17:02:30 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:02:30 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:02:30 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:02:30 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:02:32 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:02:32 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:02:32 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:02:32 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:08 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 17:03:08 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:03:08 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:03:08 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:08 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:10 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:03:10 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:03:10 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:10 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:31 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:03:31 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:03:31 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:31 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:34 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 17:03:34 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:03:34 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:03:34 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:34 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:35 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:03:35 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:03:35 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:03:35 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:02 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-15 17:04:02 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:02 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:02 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:02 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:11 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:11 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:11 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:11 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:13 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:13 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:13 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:13 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:14 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:14 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:14 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:14 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:28 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:28 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:28 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:28 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:40 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:40 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:40 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:40 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:45 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:45 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:45 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:45 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:48 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:48 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:48 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:48 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:52 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 17:04:54 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:04:54 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:04:54 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:04:54 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:05:00 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:05:00 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:05:00 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:05:00 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:05:02 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-15 17:05:04 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:05:04 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:05:04 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:05:04 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:05:45 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-15 17:05:51 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-15 17:05:51 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:05:51 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:05:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:05:51 dev [[32minfo[39m]: user [id: 21] join room [user:21]
+2026-12-15 17:05:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:06:04 dev [[32minfo[39m]: [GET] /api/users/dashboard
+2026-12-15 17:06:11 dev [[32minfo[39m]: [GET] /api/users/payments?limit=10&sortBy=date&status=ALL&sortOrder=desc
+2026-12-15 17:06:11 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-15 17:06:33 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:06:33 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:06:33 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:06:33 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:06:35 dev [[32minfo[39m]: [GET] /api/categories/ingenieurs-son
+2026-12-15 17:20:07 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:20:07 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:20:07 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:20:07 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:20:07 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:20:07 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:20:07 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:20:07 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:36:12 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:36:12 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:36:12 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:36:12 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:40:14 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:40:14 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:40:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:40:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:40:14 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 17:40:14 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 17:40:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 17:40:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 18:12:42 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 18:12:42 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 18:12:42 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 18:12:42 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 18:12:42 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 18:12:42 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 18:12:42 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 18:12:42 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 18:21:51 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 18:21:51 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 18:21:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 18:21:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 18:21:51 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 18:21:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 18:21:51 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 18:21:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 23:44:51 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 23:44:51 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 23:44:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 23:44:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 23:44:51 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-15 23:44:51 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-15 23:44:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-15 23:44:51 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 07:22:46 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 07:22:46 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 07:22:46 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 07:22:46 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 07:22:46 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 07:22:46 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 07:22:46 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 07:22:46 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 09:52:52 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 09:52:52 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 09:52:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 09:52:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 09:52:52 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 09:52:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 09:52:52 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 09:52:52 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 09:55:14 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 09:55:14 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 09:55:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 09:55:14 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 09:55:15 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 09:55:15 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 09:55:15 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 09:55:15 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:04:21 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:04:21 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:04:21 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:04:21 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:04:22 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:04:22 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:04:22 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:04:22 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:05:18 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-16 10:06:37 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-16 10:06:37 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-16 10:06:38 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-16 10:06:38 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-16 10:06:38 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-16 10:06:38 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-16 10:06:56 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:06:56 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:06:56 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:06:56 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:07:01 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-16 10:07:01 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:07:01 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:07:01 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:07:01 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:07:03 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:07:03 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:07:03 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:07:03 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:07:05 dev [[32minfo[39m]: [POST] /api/auth/refresh
+2026-12-16 10:07:06 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:07:06 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:07:06 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:07:06 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:07:54 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:07:58 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:08:07 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-16 10:08:09 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-16 10:08:09 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:08:09 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:08:09 dev [[32minfo[39m]: user [id: 21] join room [user:21]
+2026-12-16 10:08:09 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:08:09 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:09:55 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-16 10:09:55 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:09:55 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:09:55 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:09:55 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:10:11 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-16 10:10:12 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-16 10:10:12 dev [[32minfo[39m]: user [id: 21] join room [user:21]
+2026-12-16 10:10:15 dev [[32minfo[39m]: [GET] /api/users/dashboard
+2026-12-16 10:10:21 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-16 10:10:26 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:10:26 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:10:26 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:10:26 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:10:34 dev [[32minfo[39m]: [GET] /api/subscription-plans
+2026-12-16 10:10:34 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:10:46 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-16 10:10:47 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:10:47 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:10:47 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:10:47 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:16:21 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-16 10:16:22 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-16 10:16:22 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-16 10:16:22 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-16 10:16:22 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-16 10:16:22 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-16 10:16:38 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-16 10:16:38 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-16 10:16:39 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-16 10:16:39 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-16 10:16:39 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-16 10:16:39 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-16 10:17:09 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:17:09 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:17:09 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:17:09 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:21:20 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:21:20 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:21:20 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:21:20 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:21:50 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:21:50 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:21:50 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:21:50 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:27:27 dev [[32minfo[39m]: Signal SIGINT reçu, arrêt du serveur...
+2026-12-16 10:27:35 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-16 10:27:35 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-16 10:27:36 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-16 10:27:36 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-16 10:27:36 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-16 10:27:36 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-16 10:27:48 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-16 10:27:49 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-16 10:27:49 dev [[32minfo[39m]: user [id: 21] join room [user:21]
+2026-12-16 10:27:49 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:27:49 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:27:49 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:27:49 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:28:15 dev [[32minfo[39m]: [GET] /api/users/dashboard
+2026-12-16 10:28:17 dev [[32minfo[39m]: [GET] /api/users/payments?limit=10&sortBy=date&status=ALL&sortOrder=desc
+2026-12-16 10:28:17 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:28:38 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:28:38 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:28:38 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:28:38 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:28:40 dev [[32minfo[39m]: [GET] /api/announcements/search?categorySlug=producteurs&limit=20&sortBy=createdAt&sortOrder=desc
+2026-12-16 10:28:40 dev [[32minfo[39m]: [GET] /api/categories/producteurs
+2026-12-16 10:28:40 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:28:40 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:28:44 dev [[32minfo[39m]: [GET] /api/announcements/search?categorySlug=musiciens&limit=20&sortBy=createdAt&sortOrder=desc
+2026-12-16 10:28:44 dev [[32minfo[39m]: [GET] /api/categories/musiciens
+2026-12-16 10:28:44 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:28:44 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:28:47 dev [[32minfo[39m]: [GET] /api/categories/studios
+2026-12-16 10:28:47 dev [[32minfo[39m]: [GET] /api/announcements/search?categorySlug=studios&limit=20&sortBy=createdAt&sortOrder=desc
+2026-12-16 10:28:47 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:28:47 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:28:51 dev [[32minfo[39m]: [GET] /api/categories/djs
+2026-12-16 10:28:51 dev [[32minfo[39m]: [GET] /api/announcements/search?categorySlug=djs&limit=20&sortBy=createdAt&sortOrder=desc
+2026-12-16 10:28:51 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:28:51 dev [[32minfo[39m]: [CACHE MISS]
+2026-12-16 10:31:12 dev [[32minfo[39m]: [GET] /api/announcements/search?categorySlug=djs&limit=20&sortBy=createdAt&sortOrder=desc
+2026-12-16 10:31:12 dev [[32minfo[39m]: [GET] /api/categories/djs
+2026-12-16 10:31:12 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:31:12 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:33:22 dev [[32minfo[39m]: [POST] /api/auth/logout
+2026-12-16 10:33:22 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:33:22 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:33:22 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:33:22 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:33:23 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:33:23 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:33:23 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:33:23 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:33:37 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:33:39 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:33:41 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:33:43 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:33:45 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:33:46 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:33:49 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:33:56 dev [[32minfo[39m]: [POST] /api/auth/login
+2026-12-16 10:34:03 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:34:03 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:34:03 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:34:03 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:36:16 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:36:16 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:36:16 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:36:16 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:38:23 dev [[32minfo[39m]: [POST] /api/auth/social/verify
+2026-12-16 10:38:24 dev [[32minfo[39m]: [GET] /api/auth/me
+2026-12-16 10:38:24 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:38:24 dev [[32minfo[39m]: user [id: 21] join room [user:21]
+2026-12-16 10:38:24 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:38:24 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:38:24 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:46:47 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:46:47 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:46:47 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:46:47 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:47:32 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-16 10:47:32 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-16 10:47:33 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-16 10:47:33 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-16 10:47:33 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-16 10:47:33 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-16 10:48:40 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:48:40 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:48:40 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:48:40 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:51:46 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-16 10:51:47 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-16 10:51:48 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-16 10:51:48 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-16 10:51:48 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-16 10:51:48 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-16 10:52:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-16 10:52:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-16 10:52:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-16 10:53:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-16 10:53:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-16 10:53:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-16 10:53:05 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:53:05 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:53:05 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:53:05 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:53:31 dev [[32minfo[39m]: [GET] /api/categories
+2026-12-16 10:53:31 dev [[32minfo[39m]: [GET] /api/banner-slides
+2026-12-16 10:53:31 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:53:31 dev [[32minfo[39m]: [CACHE HIT]
+2026-12-16 10:54:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-16 10:54:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-16 10:54:00 dev [[32minfo[39m]: ✅ Job terminé
+2026-12-16 10:55:57 dev [[32minfo[39m]: ✅ PostgreSQL connecté via Prisma
+2026-12-16 10:55:57 dev [[32minfo[39m]: MinioService initialisé avec succès
+2026-12-16 10:55:58 dev [[32minfo[39m]: 🚀 Serveur démarré sur http://localhost:8000
+2026-12-16 10:55:58 dev [[32minfo[39m]: 📚 Documentation API: http://localhost:8000/api-docs
+2026-12-16 10:55:58 dev [[32minfo[39m]: 🏥 Health check: http://localhost:8000/health
+2026-12-16 10:55:58 dev [[32minfo[39m]: 🔧 Environnement: dev
+2026-12-16 10:56:00 dev [[32minfo[39m]: ⏰ Cron lancé : vérification des paiements
+2026-12-16 10:56:00 dev [[32minfo[39m]: 🔁 Job démarré : Vérification des transactions en PENDING
+2026-12-16 10:56:00 dev [[32minfo[39m]: ✅ Job terminé

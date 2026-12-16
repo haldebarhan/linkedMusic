@@ -23,8 +23,9 @@ export const authCanActivate: CanActivateFn = (route, state) => {
   const router = inject(Router);
   const refreshSvc = inject(RefreshTokenService);
 
-  // Si l'utilisateur est déjà considéré connecté en mémoire → on autorise
-  if (auth.snapshot.isAuthenticated) {
+  // A session restored from storage has no access token in memory. In that
+  // case, refresh it before allowing the protected route.
+  if (auth.snapshot.isAuthenticated && auth.token) {
     return true;
   }
 
@@ -50,7 +51,7 @@ export const authCanMatch: CanMatchFn = (route, segments) => {
   const router = inject(Router);
   const refreshSvc = inject(RefreshTokenService);
 
-  if (auth.snapshot.isAuthenticated) {
+  if (auth.snapshot.isAuthenticated && auth.token) {
     return true;
   }
 

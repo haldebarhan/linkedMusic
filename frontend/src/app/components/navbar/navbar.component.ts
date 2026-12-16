@@ -27,7 +27,7 @@ export class NavbarComponent implements OnInit, OnDestroy {
   constructor(
     private router: Router,
     private auth: AuthService,
-    private socketService: SocketService
+    private socketService: SocketService,
   ) {
     this.user$ = this.auth.user$;
     this.isLoggedIn$ = this.auth.isLoggedIn$;

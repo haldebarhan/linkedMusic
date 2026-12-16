@@ -51,17 +51,10 @@ export class VideoTrimmerComponent implements OnInit, OnDestroy {
 
   onVideoLoaded(): void {
     const video = this.videoPlayer.nativeElement;
-    console.log('Video loaded, duration:', video.duration); // Log pour debug
     this.videoDuration = video.duration;
     this.endTime = Math.min(this.videoDuration, this.maxDuration);
     this.startTime = 0;
-    video.addEventListener(
-      'canplaythrough',
-      () => {
-        console.log('Video can play through - ready for trimming');
-      },
-      { once: true }
-    );
+    video.addEventListener('canplaythrough', () => {}, { once: true });
   }
 
   onStartChange(): void {
@@ -145,7 +138,6 @@ export class VideoTrimmerComponent implements OnInit, OnDestroy {
     const start = Math.floor(this.startTime);
     const end = Math.floor(this.endTime);
 
-    console.log(`Trimming video from ${start}s to ${end}s`);
 
     // Émettre l'événement validated pour que le parent gère l'envoi au backend
     this.validated.emit({ start, end });

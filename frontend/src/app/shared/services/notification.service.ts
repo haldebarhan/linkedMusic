@@ -39,17 +39,16 @@ export class NotificationService {
 
   private isInitialized = false;
 
-  constructor(private socket: SocketService, private router: Router) {
-    console.log('🔔 NotificationService : Initialisation');
+  constructor(
+    private socket: SocketService,
+    private router: Router,
+  ) {
     // this.unreadCount$ = this.socket.unreadNotificationsCount$();
     this.initSocketListeners();
 
     // Si le socket est déjà connecté au moment de l'initialisation, charger immédiatement
     setTimeout(() => {
       if (this.socket.isConnected()) {
-        console.log(
-          "🔌 Socket déjà connecté à l'initialisation, chargement immédiat"
-        );
         this.socket.emit(EVENTS.NOTIFICATION_LIST);
       }
     }, 1000);
@@ -62,13 +61,8 @@ export class NotificationService {
     if (this.isInitialized) return;
     this.isInitialized = true;
 
-    console.log('🔔 NotificationService : Configuration des listeners');
-
     // 🔥 Écouter la connexion du socket pour charger automatiquement
     this.socket.on('connect', () => {
-      console.log(
-        '🔌 Socket connecté, chargement automatique des notifications'
-      );
       // Petit délai pour laisser le backend s'initialiser
       setTimeout(() => {
         this.socket.emit(EVENTS.NOTIFICATION_LIST);
@@ -77,8 +71,6 @@ export class NotificationService {
 
     // Nouvelle notification en temps réel
     this.socket.on<any>(EVENTS.NOTIFICATION_NEW, (payload) => {
-      console.log('🔔 Nouvelle notification reçue:', payload);
-
       let notification: NotificationToast;
 
       if (payload.notification) {
@@ -102,34 +94,23 @@ export class NotificationService {
 
     // Liste des notifications
     this.socket.on<any>(EVENTS.NOTIFICATION_DATA, (payload) => {
-      console.log('📬 Données notifications reçues:', payload);
-
       let notifications: any[] = [];
 
       notifications = payload;
       const mappedNotifications = notifications.map((n) => this.mapToToast(n));
-      console.log('🔔 Notifications mappées:', mappedNotifications);
       this.notificationsSubject.next(mappedNotifications);
-
-      console.log('📦 Notifications stockées:', mappedNotifications.length);
 
       // 🔥 AFFICHER les notifications NON LUES comme toasts au chargement
       const unreadNotifications = mappedNotifications.filter((n) => !n.isRead);
-      console.log(
-        '🔥 Notifications non lues trouvées:',
-        unreadNotifications.length
-      );
 
       if (unreadNotifications.length > 0) {
         // Afficher les 3 dernières notifications non lues
         const toastsToShow = unreadNotifications.slice(0, 3);
-        console.log('🎨 Affichage de', toastsToShow.length, 'toasts');
 
         toastsToShow.forEach((notification) => {
           this.showToast(notification);
         });
       } else {
-        console.log('ℹ️ Aucune notification non lue à afficher');
       }
     });
 
@@ -180,7 +161,6 @@ export class NotificationService {
    * Ajoute un toast à la queue d'affichage
    */
   private showToast(notification: NotificationToast): void {
-    console.log('🎨 Affichage toast:', notification.title);
 
     const currentQueue = this.toastQueueSubject.value;
 
@@ -201,7 +181,6 @@ export class NotificationService {
    * Retire un toast de la queue
    */
   dismissToast(notificationId: number): void {
-    console.log('❌ Dismiss toast:', notificationId);
     const currentQueue = this.toastQueueSubject.value;
     const updatedQueue = currentQueue.filter((n) => n.id !== notificationId);
     this.toastQueueSubject.next(updatedQueue);
@@ -211,7 +190,6 @@ export class NotificationService {
    * Gère le clic sur une notification
    */
   handleNotificationClick(notification: NotificationToast): void {
-    console.log('🖱️ Clic sur notification:', notification);
 
     // Marquer comme lue
     if (!notification.isRead) {
@@ -238,14 +216,13 @@ export class NotificationService {
    * Marque une notification comme lue
    */
   markAsRead(notificationId: number): void {
-    console.log('✅ Marquer comme lue:', notificationId);
 
     // Émettre au serveur
     this.socket.emit(EVENTS.NOTIFICATION_MARK_READ, { notificationId });
 
     // Mise à jour locale
     const notifications = this.notificationsSubject.value.map((n) =>
-      n.id === notificationId ? { ...n, isRead: true } : n
+      n.id === notificationId ? { ...n, isRead: true } : n,
     );
     this.notificationsSubject.next(notifications);
   }
@@ -254,7 +231,6 @@ export class NotificationService {
    * Marque toutes les notifications comme lues
    */
   markAllAsRead(): void {
-    console.log('✅ Marquer toutes comme lues');
 
     // Émettre au serveur
     this.socket.emit(EVENTS.NOTIFICATION_MARK_ALL_READ);
@@ -272,23 +248,18 @@ export class NotificationService {
    * Attend que le socket soit vraiment connecté avant d'émettre
    */
   loadNotifications(): void {
-    console.log('📤 Demande de chargement des notifications');
 
     if (this.socket.isConnected()) {
-      console.log('✅ Socket déjà connecté, émission immédiate');
       this.socket.emit(EVENTS.NOTIFICATION_LIST);
       return;
     }
 
-    // Socket pas encore connecté, écouter l'événement 'connect'
-    console.log('⏳ Socket non connecté, attente de la connexion...');
 
     let isHandled = false;
 
     const connectHandler = () => {
       if (!isHandled) {
         isHandled = true;
-        console.log('✅ Socket connecté, chargement des notifications');
         this.socket.emit(EVENTS.NOTIFICATION_LIST);
         this.socket.off('connect', connectHandler);
       }
@@ -300,7 +271,6 @@ export class NotificationService {
     setTimeout(() => {
       if (!isHandled && this.socket.isConnected()) {
         isHandled = true;
-        console.log('⏰ Timeout atteint, tentative de chargement');
         this.socket.emit(EVENTS.NOTIFICATION_LIST);
         this.socket.off('connect', connectHandler);
       } else if (!isHandled) {
