@@ -15,7 +15,7 @@ const firebaseService = FirebaseService.getInstance();
 const authMiddleware = async (
   req: AuthenticatedRequest,
   res: any,
-  next: NextFunction
+  next: NextFunction,
 ) => {
   try {
     let response: any;
@@ -94,10 +94,11 @@ const authMiddleware = async (
       });
       return res.status(401).json(response);
     }
-    user.profileImage = await storageService.generatePresignedUrl(
-      ENV.AWS_S3_DEFAULT_BUCKET,
-      user.profileImage
-    );
+    if (!user.profileImage.startsWith("https://"))
+      user.profileImage = await storageService.generatePresignedUrl(
+        ENV.AWS_S3_DEFAULT_BUCKET,
+        user.profileImage,
+      );
     req.user = { ...user, provider: decodedToken.firebase.sign_in_provider };
     req.token = token;
     next();

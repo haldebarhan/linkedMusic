@@ -65,7 +65,7 @@ export class LoginComponent implements OnInit {
       await this.auth.loginWithGoogle();
       this.router.navigateByUrl(this.redirectUrl);
     } catch (error) {
-      console.log(error);
+      console.error(error);
     }
   }
 

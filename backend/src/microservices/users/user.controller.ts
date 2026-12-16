@@ -22,9 +22,7 @@ export class UserController {
   async create(req: Request, res: Response) {
     try {
       const file = req.file as Express.Multer.File;
-      const result = file
-        ? await saveFileToBucket("profiles", file)
-        : undefined;
+      const result = await saveFileToBucket("profiles", file);
       await this.userService.createUser(req.body, result?.objectName ?? "");
       const response = formatResponse(200, {
         message:

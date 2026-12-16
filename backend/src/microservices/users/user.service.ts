@@ -95,7 +95,10 @@ export class UserService {
       ) {
         const target = (error.meta?.target as string[])?.join(", ");
         await rollbackFirebaseUser(uid);
-        await storageService.deleteFile(ENV.AWS_S3_DEFAULT_BUCKET, profileImage);
+        await storageService.deleteFile(
+          ENV.AWS_S3_DEFAULT_BUCKET,
+          profileImage,
+        );
         throw createError(409, `${target} already exists`);
       }
       await rollbackFirebaseUser(uid);
@@ -112,11 +115,11 @@ export class UserService {
   }) {
     const { limit, cursor, order, where } = params;
     const rows = await this.userRepository.findAll({
-        cursor,
-        take: limit + 1,
-        order: order,
-        where,
-      });
+      cursor,
+      take: limit + 1,
+      order: order,
+      where,
+    });
     return cursorPage(rows, limit);
   }
 
@@ -269,9 +272,11 @@ export class UserService {
         displayName: user.name,
       };
       if (exists) throw createError(409, "User with email already exist");
-      const createdUser = await this.userRepository.create({ ...createData });
-      return createdUser;
+      return await this.userRepository.create({ ...createData });
     } catch (error: any) {
+      if (error?.status) {
+        throw error;
+      }
       throw createError(500, `Failed to create user: ${error.message}`);
     }
   }

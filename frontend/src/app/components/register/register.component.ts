@@ -28,13 +28,13 @@ export class RegisterComponent {
     private fb: FormBuilder,
     private router: Router,
     private authService: ApiService,
-    private auth: AuthService
+    private auth: AuthService,
   ) {
     this.signupForm = this.fb.group({
       pseudo: ['', Validators.required],
       password: ['', [Validators.required, Validators.minLength(6)]],
       email: ['', [Validators.required, Validators.email]],
-      photo: [null],
+      photo: [null, [Validators.required]],
     });
   }
 
@@ -50,7 +50,7 @@ export class RegisterComponent {
       formData.append(
         'profileImage',
         this.selectedFile,
-        this.selectedFile.name
+        this.selectedFile.name,
       );
     }
     this.authService.register(formData).subscribe({
@@ -105,7 +105,7 @@ export class RegisterComponent {
         },
       });
     } catch (error) {
-      console.log(error);
+      console.error(error);
     }
   }
 }

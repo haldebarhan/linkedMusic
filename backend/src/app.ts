@@ -38,12 +38,17 @@ import helmet from "helmet";
 const allowed = getAllowedOrigins();
 const wsAllowed = [...allowed, "ws:", "wss:"];
 
+const requestPath = (req: Request) => req.originalUrl.split("?")[0];
+
 const skipForRateLImiter = (req: Request) =>
-  req.method === "OPTIONS" || req.path.startsWith("/socket.io");
+  req.method === "OPTIONS" || requestPath(req).startsWith("/socket.io");
+
+const isReadRequest = (req: Request) =>
+  req.method === "GET" || req.method === "HEAD" || req.method === "OPTIONS";
 
 const globalLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
-  max: 100,
+  max: 150,
   message: {
     error: "Trop de requêtes. veuillez réessayer plus tard",
     retryAfter: 15 * 60,
@@ -51,10 +56,11 @@ const globalLimiter = rateLimit({
   standardHeaders: true,
   legacyHeaders: false,
   skip: (req: Request) =>
-    req.method === "OPTIONS" ||
-    req.path.startsWith("/socket.io") ||
-    req.path.startsWith("/api/auth") ||
-    req.path.startsWith("/api/admin"),
+    isReadRequest(req) ||
+    requestPath(req).startsWith("/socket.io") ||
+    requestPath(req).startsWith("/api/auth") ||
+    requestPath(req).startsWith("/api/admin") ||
+    requestPath(req).startsWith("/api/users"),
 });
 
 const authLimiter = rateLimit({
@@ -65,7 +71,18 @@ const authLimiter = rateLimit({
     retryAfter: 15 * 60,
   },
   skipSuccessfulRequests: true,
-  skip: skipForRateLImiter,
+  skip: (req: Request) => {
+    if (skipForRateLImiter(req)) return true;
+    return ![
+      "/api/auth/login",
+      "/api/auth/register",
+      "/api/auth/activate",
+      "/api/auth/forgot-password",
+      "/api/auth/reset-password",
+      "/api/auth/social/verify",
+      "/api/auth/register/social",
+    ].includes(requestPath(req));
+  },
 });
 
 const adminLimiter = rateLimit({
@@ -75,13 +92,13 @@ const adminLimiter = rateLimit({
     error: "Limite de requêtes admin atteinte",
     retryAfter: 60,
   },
-  skip: skipForRateLImiter,
+  skip: (req: Request) => skipForRateLImiter(req) || isReadRequest(req),
 });
 
 const userLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   max: 150,
-  skip: skipForRateLImiter,
+  skip: (req: Request) => skipForRateLImiter(req) || isReadRequest(req),
 });
 
 class Server {
@@ -111,6 +128,7 @@ class Server {
     this.app.use(cors(corsConfig));
     this.app.use(
       helmet({
+        crossOriginOpenerPolicy: { policy: "same-origin-allow-popups" },
         contentSecurityPolicy: {
           directives: {
             defaultSrc: ["'self'"],
@@ -161,7 +179,6 @@ class Server {
     this.app.use(hpp());
     this.app.use(express.urlencoded({ extended: false, limit: "10mb" }));
 
-    this.app.use(globalLimiter as any);
     this.app.use(logMiddleware);
     this.app.set("trust proxy", 1);
     this.app.set("PORT", ENV.PORT ?? 8000);

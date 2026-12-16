@@ -5,7 +5,6 @@ import {
   GoogleAuthProvider,
   signInWithPopup,
   signInWithRedirect,
-  getRedirectResult,
 } from 'firebase/auth';
 import { fbAuth } from '../core/firebase';
 import { ApiService } from '../shared/services/api.service';
@@ -31,8 +30,6 @@ export class AuthService {
     private queryClient: QueryClient,
   ) {
     this.init();
-    // Gérer le flow redirect (iOS/Safari)
-    getRedirectResult(fbAuth).catch(() => {});
 
     // Écouter les mises à jour utilisateur (profil, etc.)
     this.userUpdateService.userUpdates$.subscribe((userData) => {
@@ -69,29 +66,36 @@ export class AuthService {
   // ====================== LOGIN ======================
 
   async loginWithPassword(email: string, password: string): Promise<void> {
-    const response = await firstValueFrom(this.api.loginWithPassword({ email, password }));
+    const response = await firstValueFrom(
+      this.api.loginWithPassword({ email, password }),
+    );
     this.setAccessToken(response.data.accessToken);
     await this.loadCurrentUser('password');
   }
 
   async activateAccount(email: string, token: string): Promise<void> {
-    const response = await firstValueFrom(this.api.activateAccount({ email, token }));
+    const response = await firstValueFrom(
+      this.api.activateAccount({ email, token }),
+    );
     this.setAccessToken(response.data.accessToken);
     await this.loadCurrentUser('password');
   }
 
   // ====================== GOOGLE ======================
 
-  async loginWithGoogle() {
+  async loginWithGoogle(): Promise<void> {
     const provider = new GoogleAuthProvider();
     await signInWithPopup(fbAuth, provider);
     await this.handleGoogleAuthSuccess('google');
   }
 
-  async registerWithGoogle() {
+  async registerWithGoogle(): Promise<void> {
     const provider = new GoogleAuthProvider();
     await signInWithPopup(fbAuth, provider);
-    await this.handleGoogleAuthSuccess('google');
+    const idToken = await fbAuth.currentUser!.getIdToken();
+    await firstValueFrom(this.api.registerWithGoogle(idToken));
+    this.setAccessToken(idToken);
+    await this.loadCurrentUser('google');
   }
 
   async loginWithGoogleRedirect(): Promise<void> {
@@ -186,7 +190,8 @@ export class AuthService {
   private async handleGoogleAuthSuccess(source: 'google') {
     const idToken = await fbAuth.currentUser!.getIdToken();
     const response = await firstValueFrom(this.api.socialVerify(idToken)); // ou registerWithGoogle selon le cas
-    if (response.data.accessToken) this.setAccessToken(response.data.accessToken);
+    if (response.data.accessToken)
+      this.setAccessToken(response.data.accessToken);
     await this.loadCurrentUser(source);
   }
 

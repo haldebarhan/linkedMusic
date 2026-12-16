@@ -13,7 +13,6 @@ import { AuthUser } from '../interfaces/auth';
 })
 export class ApiService<T = unknown> {
   private API_URL = environment.apiUrl;
-  /** Temporary UI page numbers mapped to backend cursors; never sent to the API. */
   private readonly cursorByPage = new Map<
     string,
     Map<number, number | undefined>
@@ -24,21 +23,17 @@ export class ApiService<T = unknown> {
     private queryClient: QueryClient,
   ) {}
 
-  /** The only class allowed to execute HTTP calls in the frontend. */
   request<R>(
     method: string,
     endpoint: string,
     options: any = {},
   ): Observable<R> {
-    // Angular's `request` overload cannot infer a body response when callers use
-    // event options (e.g. upload progress). Keep that boundary typed here.
     return this.http.request(method, `${this.API_URL}/${endpoint}`, {
       withCredentials: true,
       ...options,
     }) as Observable<R>;
   }
 
-  // Authentication endpoints remain here so HttpClient is only used by this class.
   loginWithPassword(payload: { email: string; password: string }) {
     return this.request<{
       statusCode: number;
@@ -76,14 +71,20 @@ export class ApiService<T = unknown> {
       statusCode: number;
       timestamp: string;
       data: { user: AuthUser; accessToken?: string };
-    }>('POST', 'auth/social/verify', { body: { idToken } });
+    }>('POST', 'auth/social/verify', {
+      headers: { Authorization: `Bearer ${idToken}` },
+      body: {},
+    });
   }
   registerWithGoogle(idToken: string) {
     return this.request<{
       statusCode: number;
       timestamp: string;
       data: { user: AuthUser };
-    }>('POST', 'auth/register/social', { body: { idToken } });
+    }>('POST', 'auth/register/social', {
+      headers: { Authorization: `Bearer ${idToken}` },
+      body: {},
+    });
   }
   getMe() {
     return this.request<{
@@ -115,12 +116,20 @@ export class ApiService<T = unknown> {
     options: any = {},
   ): Observable<R> {
     return from(
-      this.queryClient.fetchQuery({
-        queryKey: key,
-        queryFn: () =>
-          firstValueFrom(this.request<R>('GET', endpoint, options)),
-        staleTime: 30_000,
-      }),
+      this.queryClient
+        .fetchQuery({
+          queryKey: key,
+          queryFn: () =>
+            firstValueFrom(this.request<R>('GET', endpoint, options)),
+          staleTime: 30_000,
+        })
+        .catch((error: { status?: number }) => {
+          const cached = this.queryClient.getQueryData<R>(key);
+          if (error.status === 429 && cached !== undefined) {
+            return cached;
+          }
+          throw error;
+        }),
     );
   }
 
@@ -179,8 +188,6 @@ export class ApiService<T = unknown> {
       cursors.set(page + 1, metadata.nextCursor);
     this.cursorByPage.set(key, cursors);
 
-    // Legacy templates can still show a sequential page number, without pretending
-    // that the backend knows an expensive total count.
     (metadata as any).page = page;
     (metadata as any).totalPage = metadata.hasNext ? page + 1 : page;
     (metadata as any).total = (metadata as any).total ?? 0;
@@ -334,7 +341,6 @@ export class ApiService<T = unknown> {
     });
   }
 
-  // Admin and catalogue endpoints (previously duplicated in ApiService).
   listResources(data: {
     endpoint: string;
     cursor?: number | null;
